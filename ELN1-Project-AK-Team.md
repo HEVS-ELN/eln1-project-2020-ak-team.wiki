@@ -1,4 +1,4 @@
-### Find the module and the argument of H
+### > Find the module and the argument of H
 
 ![f1]
 
@@ -8,7 +8,7 @@
 
 ![f4]
 
-### Find Rpr with Mod(H) and Arg(H)
+### > Find Rpr with Mod(H) and Arg(H)
 
 ![f5]
 
@@ -16,7 +16,7 @@
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=V_{2}=V_{1}*\frac{R_{pr}||Zcpr}{R_{1}%2BR_{pr}||Zcpr}=V_{1}*\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{1%2Bj\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}}
 
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=H=\frac{V_{1}}{V_{2}}=\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{1%2Bj\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}}
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=H=\frac{V_{2}}{V_{1}}=\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{1%2Bj\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}}
 
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=Mod(H)=\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{\sqrt{1%2B\Big(\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}\Big)^2}
 
