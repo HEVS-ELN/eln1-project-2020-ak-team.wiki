@@ -1,5 +1,27 @@
-__Find the module and the argument of H__
+### Find the module and the argument of H
 
 ![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=V2=V1*\frac{Rpr||Zcpr}{R1+Rpr||Zcpr}=V1*\frac{\frac{1}{\frac{1}{Rpr}+\frac{1}{j\omegaC}}}{R1+\frac{1}{\frac{1}{Rpr}+\frac{1}{j\omegaC}}}
+![f2]
+
+![f3]
+
+![f4]
+
+### Find Rpr with Mod(H) and Arg(H)
+
+![f5]
+
+![f6]
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=V_{2}=V_{1}*\frac{R_{pr}||Zcpr}{R_{1}%2BR_{pr}||Zcpr}=V_{1}*\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{1%2Bj\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}}
+
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=H=\frac{V_{1}}{V_{2}}=\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{1%2Bj\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}}
+
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=Mod(H)=\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{\sqrt{1%2B\Big(\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}\Big)^2}
+
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=Arg(H)=-arctan\Big(\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}\Big)}
+
+[f5]: http://chart.apis.google.com/chart?cht=tx&chl=Mod(H)=\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{\sqrt{1%2Btan(Arg(H))}}\Leftrightarrow%20R_{pr}\Bigg(\frac{1}{\sqrt{1%2Btan(Arg(H))}}-Mod(H)\bigg)
+
+[f6]: http://chart.apis.google.com/chart?cht=tx&chl=\Leftrightarrow%20R_{pr}=\frac{Mod(H)*R_{1}*\sqrt{1%2Btan(Arg(H))}}{1-Mod(H)*\sqrt{1%2Btan(Arg(H))}}
