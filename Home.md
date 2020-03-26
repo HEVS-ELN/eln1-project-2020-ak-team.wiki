@@ -1,4 +1,4 @@
-# Welcome to the ELN1 Project 2020 wiki of Alexandre Figueiredo & Kenny Ecoeur !
+# Welcome on Alexandre Figueiredo & Kenny Ecoeur Wiki!
 
 As part of our electronics course at the Wallis University of Applied Sciences, a project to design an automatic watering can is to be carried out.
 
