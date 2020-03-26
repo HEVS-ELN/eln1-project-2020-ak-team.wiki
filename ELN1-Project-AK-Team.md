@@ -31,4 +31,4 @@
 
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\Leftrightarrow%20R_{pr}=\frac{Mod(H)*R_{1}*\sqrt{1%2Btan(Arg(H))^2}}{1-Mod(H)*\sqrt{1%2Btan(Arg(H))^2}}
 
-[f7]: http://chart.apis.google.com/chart?cht=tx&chl=-\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}=tan(Arg(H))\Leftrightarrow%20C=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{\omega%20R_{pr}R_{1}}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{2\pi%20f*R_{pr}R_{1}}
+[f7]: http://chart.apis.google.com/chart?cht=tx&chl=-\omega%20C_{pr}\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}=tan(Arg(H))\Leftrightarrow%20C_{pr}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{\omega%20R_{pr}R_{1}}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{2\pi%20f*R_{pr}R_{1}}
