@@ -9,5 +9,4 @@ On your right, you can find the differents sections where somes informations abo
 
 Enjoy !
 
-
 Alexandre Figueiredo & Kenny Ecoeur
