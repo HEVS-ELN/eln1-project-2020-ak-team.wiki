@@ -16,9 +16,8 @@
 
 ### > Find Cpr with Arg(V2), Freq(V2) R1 and Rpr
 
-![f5]
+![f7]
 
-![f6]
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=V_{2}=V_{1}*\frac{R_{pr}||Zcpr}{R_{1}%2BR_{pr}||Zcpr}=V_{1}*\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{1%2Bj\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}}
 
@@ -28,6 +27,8 @@
 
 [f4]: http://chart.apis.google.com/chart?cht=tx&chl=Arg(H)=-arctan\Big(\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}\Big)}
 
-[f5]: http://chart.apis.google.com/chart?cht=tx&chl=Mod(H)=\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{\sqrt{1%2Btan(Arg(H))^2}}\Leftrightarrow%20R_{pr}\Bigg(\frac{1}{\sqrt{1%2Btan(Arg(H))^2}}-Mod(H)\bigg)
+[f5]: http://chart.apis.google.com/chart?cht=tx&chl=Mod(H)=\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{\sqrt{1%2Btan(Arg(H))^2}}\Leftrightarrow%20R_{pr}\Bigg(\frac{1}{\sqrt{1%2Btan(Arg(H))^2}}-Mod(H)\bigg)=Mod(H)*R_{1}
 
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\Leftrightarrow%20R_{pr}=\frac{Mod(H)*R_{1}*\sqrt{1%2Btan(Arg(H))^2}}{1-Mod(H)*\sqrt{1%2Btan(Arg(H))^2}}
+
+[f7]: http://chart.apis.google.com/chart?cht=tx&chl=-\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}=tan(Arg(H))\Leftrightarrow%20C=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{\omega%20R_{pr}R_{1}}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{2\pi%20f*R_{pr}R_{1}}
