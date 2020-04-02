@@ -1,12 +1,14 @@
 # Abstract
-Dans cette partie, un model du probe pour LTSpice sera créé. Pour se faire, la fonction de transfert du circuit a été calculée. A partir de cette expression, son amplitude et sa phase ont pu être calculés.
-Dès lors, Rpr et Cpr ont pu être calculées en fonction de différents paramètres cités plus bas.
+In this part, a model of the probe for LTSpice will be created. To do so, the transfer function of the circuit has been calculated. From this expression, its amplitude and phase could be calculated.
+From then on, Rpr and Cpr could be calculated according to different parameters mentioned below.
 
-Ensuite, à l'aide de Matlab, nos différentes valeurs de Rpr et Cpr ont pu être plotées en fonction de la fréquence afin de déterminer quelle fréquence  utilisée dans notre applications.
+Then, with the help of Matlab, our different values of Rpr and Cpr could be plotted as a function of frequency in order to determine which frequency is used in our application.
 
-Enfin, en ajoutant l'impédance du scope, les valeurs réelles de Rpr et Cpr sont calculées.
+Finally, by adding the impedance of the scope, the real values of Rpr and Cpr are calculated.
 
-La vérification de ce modèle est décrite dans la section suivante du Wiki.
+The verification of this model is described in the next section of the Wiki.
+
+Translated with www.DeepL.com/Translator (free version)
 
 ***
 ### 1. Find the transfert function
