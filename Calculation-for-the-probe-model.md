@@ -88,7 +88,31 @@ The optimal frquency is when there's a great difference between each level of hu
 2kHz seems to be the best option. It offers a lot of space between each impedance et capacitance values !
 
 ***
-### 8. Set working frequency 
+### 8. Probe impedance with Rpr and Cpr
+***
+
+Values each level of humidity for Rpr and Cpr are extracted from the Matlab plot at 2kHz.
+
+<p align="center">
+  <img src="https://i.ibb.co/B6knpt0/Values-Rpr-Cpr-Excel.png" alt="Values-Rpr-Cpr-Excel" ><br/>
+  <figcaption>Figure 5 : Values for Rpr and Cpr at 2kHz<figcaption>
+</p>
+
+The schema has been set up in order to be able to try different values of R1 and analyze how circuit reacts.
+
+<p align="center">
+  <img src="https://i.ibb.co/zFYWQns/Circuit-LTSpice.png" alt="Circuit-LTSpice" ><br/>
+  <figcaption>Figure 6 : LTspice schma and commands<figcaption>
+</p>
+
+***
+### 10. Choice of R1
+***
+
+Many simulation where made in LTspice
+
+***
+### 10. Square wave simulation
 ***
 
 <p align="center">
