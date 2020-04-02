@@ -15,9 +15,9 @@ Using these expressions, Rpr could be calculated as a function of the phase of H
 ### 1. Find the module and the argument of H
 ***
 
-                             ![f1]
+![f1]
 
-                             ![f2]
+![f2]
 
 ***
 ### 2. Find Mod(H) and Arg(H)
@@ -140,5 +140,4 @@ Many simulation where made in LTspice
 [f7]: http://chart.apis.google.com/chart?cht=tx&chl=-\omega%20C_{pr}*\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}=tan(Arg(H))\Leftrightarrow%20C_{pr}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{\omega%20R_{pr}R_{1}}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{2\pi%20f*R_{pr}R_{1}}
 
 [f8]: http://chart.apis.google.com/chart?cht=tx&chl=Real_{R_{pr}}=\frac{1}{\frac{1}{R_{pr}}-\frac{1}{R_{scope}}}
-
 [f9]: http://chart.apis.google.com/chart?cht=tx&chl=Real_{C_{pr}}=C_{pr}-C_{scope}
