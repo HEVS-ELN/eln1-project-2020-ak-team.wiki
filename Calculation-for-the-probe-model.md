@@ -1,3 +1,6 @@
+First, an equation for V2/V1 was written from the circuit below.
+![](https://ibb.co/dgw0VfV)
+
 ### > Find the module and the argument of H
 
 ![f1]
