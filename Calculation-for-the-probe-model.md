@@ -73,8 +73,23 @@ To complete this task, adjustments on Rpr and Cpr had to be made because in a fi
 
 ![f9]
 
+As you can see, Rpr and Cpr doesn't influence final value since the scope resistance is big and capacitor is small.
+So Rscope and Cscope can be ignored for the probe circuit.
 
+***
+### 7. Set working frequency 
+***
 
+<img height="400" width="250" src="https://i.ibb.co/gb0hD1G/Plot-Prob2k-Hz.png" alt="Plot-Prob2k-Hz"><br/>
+  <figcaption>Figure 4 : Plot for Rpr and Cpr at 2kHz<figcaption>
+</p>
+
+The optimal frquency is when there's a great difference between each level of humidity.
+2kHz seems to be the best option. It offers a lot of space between each impedance et capacitance values !
+
+***
+### 8. Set working frequency 
+***
 
 <p align="center">
   <img height="400" width="250" src="https://i.ibb.co/52d6HsD/LTspice-Simulation.png" alt="LTspice-Simulation"" alt="Circuit-Probe"><br/>
