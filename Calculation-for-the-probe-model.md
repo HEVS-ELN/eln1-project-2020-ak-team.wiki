@@ -51,14 +51,35 @@ This can be done by using Arg(H) from part **2.**
 
 After inserting those previous values, the plot is the following :
 
-(Insert plot here)
+<p align="center">
+  <img height="400" width="400" src="https://i.ibb.co/pZyRzrF/PlotProb.png" alt="PlotProb"><br/>
+  <figcaption>Figure 2 : Plot for Rpr and Cpr<figcaption>
+</p>
+
+The analysis of this graph will be done in part **7.**
+
+***
+### 6. Adjustment for Rscope and Cscope
+***
+
+<p align="center">
+  <img src="https://i.ibb.co/Cn2nss6/Probe-Model-With-Scope.jpg" alt="Probe-Model-With-Scope"><br/>
+  <figcaption>Figure 3 : Circuit probe with scope part<figcaption>
+</p>
 
 To complete this task, adjustments on Rpr and Cpr had to be made because in a first step, Rscope and Cscope had been ignored.
 
-(Describe method here)
+![f8]
+
+![f9]
 
 
 
+
+<p align="center">
+  <img height="400" width="250" src="https://i.ibb.co/52d6HsD/LTspice-Simulation.png" alt="LTspice-Simulation"" alt="Circuit-Probe"><br/>
+  <figcaption>Figure 2 : Plot for Rpr and Cpr<figcaption>
+</p>
 
 
 
@@ -77,3 +98,7 @@ To complete this task, adjustments on Rpr and Cpr had to be made because in a fi
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\Leftrightarrow%20R_{pr}=\frac{Mod(H)*R_{1}*\sqrt{1%2Btan(Arg(H))^2}}{1-Mod(H)*\sqrt{1%2Btan(Arg(H))^2}}
 
 [f7]: http://chart.apis.google.com/chart?cht=tx&chl=-\omega%20C_{pr}*\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}=tan(Arg(H))\Leftrightarrow%20C_{pr}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{\omega%20R_{pr}R_{1}}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{2\pi%20f*R_{pr}R_{1}}
+
+[f8]: http://chart.apis.google.com/chart?cht=tx&chl=Real_{R_{pr}}=\frac{1}{\frac{1}{R_{pr}}-\frac{1}{R_{scope}}}
+
+[f9]: http://chart.apis.google.com/chart?cht=tx&chl=Real_{C_{pr}}=C_{pr}-C_{scope}
