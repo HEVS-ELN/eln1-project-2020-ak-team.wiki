@@ -1,7 +1,8 @@
 First, an equation for V2/V1 was written from the circuit below.
 
 <p align="center">
-  <img width="300" height="150" src="https://i.ibb.co/X8rZKWK/Circuit-Probe.png" alt="Circuit-Probe">
+  <img width="300" height="150" src="https://i.ibb.co/X8rZKWK/Circuit-Probe.png" alt="Circuit-Probe"><br/>
+  <figcaption>Figure 1 : Circuit probe<figcaption>
 </p>
 
 ### > Find the module and the argument of H
