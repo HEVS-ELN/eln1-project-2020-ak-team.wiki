@@ -1,3 +1,5 @@
+# Abstract
+
 First, an equation for V2/V1 was written from the circuit below.
 
 <p align="center">
@@ -9,7 +11,9 @@ Then this expression was split into an amplitude and phase part.
 
 Using these expressions, Rpr could be calculated as a function of the phase of H, the amplitude of H and R1.
 
-### > Find the module and the argument of H
+***
+### 1. Find the module and the argument of H
+***
 
 ![f1]
 
@@ -19,7 +23,9 @@ Using these expressions, Rpr could be calculated as a function of the phase of H
 
 ![f4]
 
-### > Find Rpr with Mod(H) and Arg(H)
+***
+### 2. Find Rpr with Mod(H) and Arg(H)
+***
 
 ![f5]
 
@@ -27,9 +33,16 @@ Using these expressions, Rpr could be calculated as a function of the phase of H
 
 Similarly for Cpr which uses the phase of H, the frequency of H, R1 and Rpr.
 
-### > Find Cpr with Arg(H), Freq(H) R1 and Rpr
+***
+### 3. Find Cpr with Arg(H), Freq(H) R1 and Rpr
+***
 
 ![f7]
+
+
+
+
+
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=V_{2}=V_{1}*\frac{R_{pr}||Zcpr}{R_{1}%2BR_{pr}||Zcpr}=V_{1}*\frac{R_{pr}}{R_{pr}%2BR_{1}}*\frac{1}{1%2Bj\omega%20C\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}}
 
