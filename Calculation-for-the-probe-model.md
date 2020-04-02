@@ -5,6 +5,10 @@ First, an equation for V2/V1 was written from the circuit below.
   <figcaption>Figure 1 : Circuit probe<figcaption>
 </p>
 
+Then this expression was split into an amplitude and phase part.
+
+Using these expressions, Rpr could be calculated as a function of the phase of H, the amplitude of H and R1.
+
 ### > Find the module and the argument of H
 
 ![f1]
@@ -21,7 +25,9 @@ First, an equation for V2/V1 was written from the circuit below.
 
 ![f6]
 
-### > Find Cpr with Arg(V2), Freq(V2) R1 and Rpr
+Similarly for Cpr which uses the phase of H, the frequency of H, R1 and Rpr.
+
+### > Find Cpr with Arg(H), Freq(H) R1 and Rpr
 
 ![f7]
 
@@ -38,3 +44,11 @@ First, an equation for V2/V1 was written from the circuit below.
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\Leftrightarrow%20R_{pr}=\frac{Mod(H)*R_{1}*\sqrt{1%2Btan(Arg(H))^2}}{1-Mod(H)*\sqrt{1%2Btan(Arg(H))^2}}
 
 [f7]: http://chart.apis.google.com/chart?cht=tx&chl=-\omega%20C_{pr}*\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}=tan(Arg(H))\Leftrightarrow%20C_{pr}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{\omega%20R_{pr}R_{1}}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{2\pi%20f*R_{pr}R_{1}}
+
+Having written our Matlab script, Rpr and Cpr could be plotted as a function of the frequency.
+
+(Insert plot here)
+
+To complete this first task, adjustments on Rpr and Cpr had to be made because in a first step, Rscope and Cscope had been ignored.
+
+(Describe method here)
