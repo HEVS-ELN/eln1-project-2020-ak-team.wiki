@@ -1,4 +1,4 @@
-<div style="text-align: right">
+<div style="text-align: center">
 
 # Abstract
 In this part, a model of the probe for LTSpice will be created. To do so, the transfer function of the circuit has been calculated. From this expression, its amplitude and phase could be calculated.
