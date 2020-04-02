@@ -1,5 +1,3 @@
-<div style="text-align: center">
-
 # Abstract
 In this part, a model of the probe for LTSpice will be created. To do so, the transfer function of the circuit has been calculated. From this expression, its amplitude and phase could be calculated.
 From then on, Rpr and Cpr could be calculated according to different parameters mentioned below.
@@ -106,5 +104,3 @@ So Rscope and Cscope can be ignored for the probe circuit.
 [f8]: http://chart.apis.google.com/chart?cht=tx&chl=Real_{R_{pr}}=\frac{1}{\frac{1}{R_{pr}}-\frac{1}{R_{scope}}}
 
 [f9]: http://chart.apis.google.com/chart?cht=tx&chl=Real_{C_{pr}}=C_{pr}-C_{scope}
-
-</div>
