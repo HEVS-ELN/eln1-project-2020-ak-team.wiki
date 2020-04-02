@@ -80,7 +80,8 @@ So Rscope and Cscope can be ignored for the probe circuit.
 ### 7. Set working frequency 
 ***
 
-<img height="400" width="250" src="https://i.ibb.co/gb0hD1G/Plot-Prob2k-Hz.png" alt="Plot-Prob2k-Hz"><br/>
+<p align="center">
+  <img height="400" width="400" src="https://i.ibb.co/gb0hD1G/Plot-Prob2k-Hz.png" alt="Plot-Prob2k-Hz"><br/>
   <figcaption>Figure 4 : Plot for Rpr and Cpr at 2kHz<figcaption>
 </p>
 
@@ -94,14 +95,14 @@ The optimal frquency is when there's a great difference between each level of hu
 Values each level of humidity for Rpr and Cpr are extracted from the Matlab plot at 2kHz.
 
 <p align="center">
-  <img src="https://i.ibb.co/B6knpt0/Values-Rpr-Cpr-Excel.png" alt="Values-Rpr-Cpr-Excel" ><br/>
+  <img height="150" width="400" src="https://i.ibb.co/B6knpt0/Values-Rpr-Cpr-Excel.png" alt="Values-Rpr-Cpr-Excel" ><br/>
   <figcaption>Figure 5 : Values for Rpr and Cpr at 2kHz<figcaption>
 </p>
 
 The schema has been set up in order to be able to try different values of R1 and analyze how circuit reacts.
 
 <p align="center">
-  <img src="https://i.ibb.co/zFYWQns/Circuit-LTSpice.png" alt="Circuit-LTSpice" ><br/>
+  <img height="200" width="400" src="https://i.ibb.co/zFYWQns/Circuit-LTSpice.png" alt="Circuit-LTSpice" ><br/>
   <figcaption>Figure 6 : LTspice schma and commands<figcaption>
 </p>
 
