@@ -8,8 +8,6 @@ Finally, by adding the impedance of the scope, the real values of Rpr and Cpr ar
 
 The verification of this model is described in the next section of the Wiki.
 
-Translated with www.DeepL.com/Translator (free version)
-
 ***
 ### 1. Find the transfert function
 ***
