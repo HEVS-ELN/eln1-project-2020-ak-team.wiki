@@ -30,6 +30,7 @@ Using these expressions, Rpr could be calculated as a function of the phase of H
 ***
 ### 3. Find Rpr with Mod(V2), Arg(V2) and R1
 ***
+
 Module and argument for V2 are the same than H (V2/V1)
 
 ![f5]
@@ -39,6 +40,7 @@ Module and argument for V2 are the same than H (V2/V1)
 ***
 ### 4. Find Cpr with Arg(V2), Freq(V2), R1 and Rpr
 ***
+
 Now that Rpr is known, it can be used to find Cpr
 
 This can be done by using Arg(H) from part **2.**
@@ -75,53 +77,6 @@ To complete this task, adjustments on Rpr and Cpr had to be made because in a fi
 
 As you can see, Rpr and Cpr doesn't influence final value since the scope resistance is big and capacitor is small.
 So Rscope and Cscope can be ignored for the probe circuit.
-
-***
-### 7. Set working frequency 
-***
-
-<p align="center">
-  <img height="400" width="400" src="https://i.ibb.co/gb0hD1G/Plot-Prob2k-Hz.png" alt="Plot-Prob2k-Hz"><br/>
-  <figcaption>Figure 4 : Plot for Rpr and Cpr at 2kHz<figcaption>
-</p>
-
-The optimal frquency is when there's a great difference between each level of humidity.
-2kHz seems to be the best option. It offers a lot of space between each impedance et capacitance values !
-
-***
-### 8. Probe impedance with Rpr and Cpr
-***
-
-Values each level of humidity for Rpr and Cpr are extracted from the Matlab plot at 2kHz.
-
-<p align="center">
-  <img height="150" width="400" src="https://i.ibb.co/B6knpt0/Values-Rpr-Cpr-Excel.png" alt="Values-Rpr-Cpr-Excel" ><br/>
-  <figcaption>Figure 5 : Values for Rpr and Cpr at 2kHz<figcaption>
-</p>
-
-The schema has been set up in order to be able to try different values of R1 and analyze how circuit reacts.
-
-<p align="center">
-  <img height="200" width="400" src="https://i.ibb.co/zFYWQns/Circuit-LTSpice.png" alt="Circuit-LTSpice" ><br/>
-  <figcaption>Figure 6 : LTspice schma and commands<figcaption>
-</p>
-
-***
-### 10. Choice of R1
-***
-
-Many simulation where made in LTspice
-
-***
-### 10. Square wave simulation
-***
-
-<p align="center">
-  <img height="400" width="250" src="https://i.ibb.co/52d6HsD/LTspice-Simulation.png" alt="LTspice-Simulation"" alt="Circuit-Probe"><br/>
-  <figcaption>Figure 2 : Plot for Rpr and Cpr<figcaption>
-</p>
-
-
 
 
 
