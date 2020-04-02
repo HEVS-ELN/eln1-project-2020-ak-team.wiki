@@ -1,5 +1,3 @@
-<div style="text-align: center">
-
 ***
 ### 7. Set working frequency 
 ***
@@ -63,5 +61,3 @@ This part is done by the teacher because we don't have the necessary material
   <img height="350" width="400" src="https://i.ibb.co/WxzXXJB/Imported-Data-LTSpice-To-Matlab.png" alt="Imported-Data-LTSpice-To-Matlab"><br/>
   <figcaption>Figure 8 : Imported datas from LTspice to Matlab<figcaption>
 </p>
-
-</div>
