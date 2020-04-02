@@ -15,9 +15,9 @@ Using these expressions, Rpr could be calculated as a function of the phase of H
 ### 1. Find the module and the argument of H
 ***
 
-![f1]
+                             ![f1]
 
-![f2]
+                             ![f2]
 
 ***
 ### 2. Find Mod(H) and Arg(H)
