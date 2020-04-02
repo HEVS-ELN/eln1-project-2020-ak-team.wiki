@@ -47,3 +47,17 @@ The following simulation corresponds to the circuit outpout. The capacitor charg
 
 Those signals looks good. Each of them has a quite large amplitude.
 
+***
+### 11. Model measurements and comparison with values
+***
+
+This part is done by the teacher because we don't have the necessary material
+
+***
+### 12. Exporting LTspice data to Matlab
+***
+
+<p align="center">
+  <img src="https://i.ibb.co/WxzXXJB/Imported-Data-LTSpice-To-Matlab.png" alt="Imported-Data-LTSpice-To-Matlab"><br/>
+  <figcaption>Figure 8 : Imported datas from LTspice to Matlab<figcaption>
+</p>
