@@ -19,25 +19,45 @@ Using these expressions, Rpr could be calculated as a function of the phase of H
 
 ![f2]
 
+***
+### 2. Find Mod(H) and Arg(H)
+***
+
 ![f3]
 
 ![f4]
 
 ***
-### 2. Find Rpr with Mod(H) and Arg(H)
+### 3. Find Rpr with Mod(V2), Arg(V2) and R1
 ***
+Module and argument for V2 are the same than H (V2/V1)
 
 ![f5]
 
 ![f6]
 
-Similarly for Cpr which uses the phase of H, the frequency of H, R1 and Rpr.
+***
+### 4. Find Cpr with Arg(V2), Freq(V2), R1 and Rpr
+***
+Now that Rpr is known, it can be used to find Cpr
 
-***
-### 3. Find Cpr with Arg(H), Freq(H) R1 and Rpr
-***
+This can be done by using Arg(H) from part **2.**
 
 ![f7]
+
+***
+### 5. Plot Rpr and Cpr on Matlab as a function of the frequency
+***
+
+After inserting those previous values, the plot is the following :
+
+(Insert plot here)
+
+To complete this task, adjustments on Rpr and Cpr had to be made because in a first step, Rscope and Cscope had been ignored.
+
+(Describe method here)
+
+
 
 
 
@@ -57,11 +77,3 @@ Similarly for Cpr which uses the phase of H, the frequency of H, R1 and Rpr.
 [f6]: http://chart.apis.google.com/chart?cht=tx&chl=\Leftrightarrow%20R_{pr}=\frac{Mod(H)*R_{1}*\sqrt{1%2Btan(Arg(H))^2}}{1-Mod(H)*\sqrt{1%2Btan(Arg(H))^2}}
 
 [f7]: http://chart.apis.google.com/chart?cht=tx&chl=-\omega%20C_{pr}*\frac{R_{1}R_{pr}}{R_{1}%2BR_{pr}}=tan(Arg(H))\Leftrightarrow%20C_{pr}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{\omega%20R_{pr}R_{1}}=-\frac{tan(Arg(H))*(R_{1}%2BR_{pr})}{2\pi%20f*R_{pr}R_{1}}
-
-Having written our Matlab script, Rpr and Cpr could be plotted as a function of the frequency.
-
-(Insert plot here)
-
-To complete this first task, adjustments on Rpr and Cpr had to be made because in a first step, Rscope and Cscope had been ignored.
-
-(Describe method here)
