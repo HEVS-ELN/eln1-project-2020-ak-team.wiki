@@ -1,12 +1,14 @@
 # Abstract
-In this part, a model of the probe for LTSpice will be created. To do so, the transfer function of the circuit has been calculated. From this expression, its amplitude and phase could be calculated.
+In this part, a model of the probe for LTspice will be created. To do so, the transfer function of the circuit has been calculated. From this expression, its amplitude and phase could be calculated.
 From then on, Rpr and Cpr could be calculated according to different parameters mentioned below.
 
 Then, with the help of Matlab, our different values of Rpr and Cpr could be plotted as a function of frequency in order to determine which frequency is used in our application.
 
 Finally, by adding the impedance of the scope, the real values of Rpr and Cpr are calculated.
 
-The verification of this model is described in the next section of the Wiki.
+The following parts are organized and numbered according to the given PDF called "_Projet\_intro_".
+
+The verification of this model is described in the page called "_Probe model verification with LTspice_".
 
 ***
 ### 1. Find the transfert function
