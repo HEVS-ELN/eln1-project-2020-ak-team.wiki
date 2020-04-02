@@ -1,5 +1,16 @@
 # Abstract
+Dans cette partie, un model du probe pour LTSpice sera créé. Pour se faire, la fonction de transfert du circuit a été calculée. A partir de cette expression, son amplitude et sa phase ont pu être calculés.
+Dès lors, Rpr et Cpr ont pu être calculées en fonction de différents paramètres cités plus bas.
 
+Ensuite, à l'aide de Matlab, nos différentes valeurs de Rpr et Cpr ont pu être plotées en fonction de la fréquence afin de déterminer quelle fréquence  utilisée dans notre applications.
+
+Enfin, en ajoutant l'impédance du scope, les valeurs réelles de Rpr et Cpr sont calculées.
+
+La vérification de ce modèle est décrite dans la section suivante du Wiki.
+
+***
+### 1. Find the transfert function
+***
 First, an equation for V2/V1 was written from the circuit below.
 
 <p align="center">
@@ -9,12 +20,6 @@ First, an equation for V2/V1 was written from the circuit below.
 
 Then this expression was split into an amplitude and phase part.
 
-Using these expressions, Rpr could be calculated as a function of the phase of H, the amplitude of H and R1.
-
-***
-### 1. Find the module and the argument of H
-***
-
 ![f1]
 
 ![f2]
@@ -22,6 +27,7 @@ Using these expressions, Rpr could be calculated as a function of the phase of H
 ***
 ### 2. Find Mod(H) and Arg(H)
 ***
+ Then, the transfert function was split into an amplitude and phase part.
 
 ![f3]
 
@@ -30,6 +36,7 @@ Using these expressions, Rpr could be calculated as a function of the phase of H
 ***
 ### 3. Find Rpr with Mod(V2), Arg(V2) and R1
 ***
+Using these expressions, Rpr could be calculated as a function of the phase of H, the amplitude of H and R1.
 
 Module and argument for V2 are the same than H (V2/V1)
 
