@@ -16,3 +16,5 @@ Finally, a cover is attached by means of its tabs and a slight rotation and allo
   <img width="400" height="350" src="https://i.ibb.co/Ybx6zxz/Screen-Boitier-Ouvert.png" alt="Screen-Boitier-Ouvert" ><br/>
   <figcaption>Figure 2 : Case opened<figcaption>
 </p>
+
+See figures below.
