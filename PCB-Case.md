@@ -8,11 +8,11 @@ The PCB is fixed inside the case with two small screws. There's space for compon
 Finally, a cover is attached by means of its tabs and a slight rotation and allows the user to access and replace the battery easily. 
 
 <p align="center">
-  <img width="400" height="400" src="https://i.ibb.co/kcpBdWF/Screen-Boitier.png" alt="Screen-Boitier" ><br/>
+  <img width="400" height="350" src="https://i.ibb.co/kcpBdWF/Screen-Boitier.png" alt="Screen-Boitier" ><br/>
   <figcaption>Figure 1 : Case closed <figcaption>
 </p>
 
 <p align="center">
-  <img width="400" height="400" src="https://i.ibb.co/Ybx6zxz/Screen-Boitier-Ouvert.png" alt="Screen-Boitier-Ouvert" ><br/>
+  <img width="400" height="350" src="https://i.ibb.co/Ybx6zxz/Screen-Boitier-Ouvert.png" alt="Screen-Boitier-Ouvert" ><br/>
   <figcaption>Figure 2 : Case opened<figcaption>
 </p>
